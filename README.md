@@ -1,4 +1,4 @@
-- 👋 Hi, I’m @tisto21
+- 👋 Hi, I’m @tistonius
 - 👀 I’m interested in Home automation
 - 🌱 I’m currently learning to automate my entire daily routine
 - 💞️ I’m looking to collaborate on ...
